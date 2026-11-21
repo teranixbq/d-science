@@ -1,32 +1,32 @@
 [
   {
-    "id": "xtools-at/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic",
-    "pipeline_tag": "Text Generation",
-    "updated_text": "Updated 3 days ago",
-    "download_text": "29.6k"
-  },
-  {
-    "id": "MiniMaxAI/MiniMax-H3-Image",
-    "pipeline_tag": "Text To Image",
-    "updated_text": "Updated today",
-    "download_text": "609.1k"
-  },
-  {
-    "id": "Qwen/Qwen3.8-27B",
+    "id": "thinkingmachines/Inkling-2-Mini",
     "pipeline_tag": "Image Text To Text",
-    "updated_text": "Updated 9 days ago",
-    "download_text": "6.8M"
+    "updated_text": "Updated today",
+    "download_text": "7.9k"
   },
   {
-    "id": "Lightricks/LTX-2.5",
-    "pipeline_tag": "Image To Video",
-    "updated_text": "Updated 36 days ago",
-    "download_text": "2.8M"
+    "id": "higurashi-ai/Haru-4B",
+    "pipeline_tag": "Audio To Audio",
+    "updated_text": "Updated 8 days ago",
+    "download_text": "8.1k"
   },
   {
-    "id": "Comfy-Org/MiniMax-H3-Image",
-    "pipeline_tag": "Text To Image",
-    "updated_text": "Updated 5 days ago",
-    "download_text": "2.3M"
+    "id": "harness-hub/Qwen3.8-27B-pi-adapted",
+    "pipeline_tag": "Image Text To Text",
+    "updated_text": "Updated today",
+    "download_text": "2.4k"
+  },
+  {
+    "id": "Sentinel7/h3",
+    "pipeline_tag": "",
+    "updated_text": "Updated 2 days ago",
+    "download_text": "0"
+  },
+  {
+    "id": "unsloth/Inkling-2-Mini-GGUF",
+    "pipeline_tag": "Image Text To Text",
+    "updated_text": "Updated today",
+    "download_text": "238.2k"
   }
 ]
