@@ -2,31 +2,31 @@
   {
     "id": "thinkingmachines/Inkling-2-Mini",
     "pipeline_tag": "Image Text To Text",
-    "updated_text": "Updated today",
-    "download_text": "7.9k"
-  },
-  {
-    "id": "higurashi-ai/Haru-4B",
-    "pipeline_tag": "Audio To Audio",
-    "updated_text": "Updated 8 days ago",
-    "download_text": "8.1k"
-  },
-  {
-    "id": "harness-hub/Qwen3.8-27B-pi-adapted",
-    "pipeline_tag": "Image Text To Text",
-    "updated_text": "Updated today",
-    "download_text": "2.4k"
-  },
-  {
-    "id": "Sentinel7/h3",
-    "pipeline_tag": "",
-    "updated_text": "Updated 2 days ago",
-    "download_text": "0"
+    "updated_text": "Updated 1 days ago",
+    "download_text": "96.5k"
   },
   {
     "id": "unsloth/Inkling-2-Mini-GGUF",
     "pipeline_tag": "Image Text To Text",
-    "updated_text": "Updated today",
-    "download_text": "238.2k"
+    "updated_text": "Updated 2 days ago",
+    "download_text": "2.4M"
+  },
+  {
+    "id": "inworld/voice-isolator",
+    "pipeline_tag": "Audio To Audio",
+    "updated_text": "Updated 12 days ago",
+    "download_text": "15.2k"
+  },
+  {
+    "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+    "pipeline_tag": "Image Text To Text",
+    "updated_text": "Updated 2 days ago",
+    "download_text": "762.5k"
+  },
+  {
+    "id": "SulphurAI/Sulphur-3",
+    "pipeline_tag": "",
+    "updated_text": "Updated 5 days ago",
+    "download_text": "189.7k"
   }
 ]
