@@ -3,30 +3,30 @@
     "id": "thinkingmachines/Inkling-2-Mini",
     "pipeline_tag": "Image Text To Text",
     "updated_text": "Updated 1 days ago",
-    "download_text": "96.5k"
+    "download_text": "264.8k"
   },
   {
-    "id": "unsloth/Inkling-2-Mini-GGUF",
+    "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+    "pipeline_tag": "Text Generation",
+    "updated_text": "Updated 7 days ago",
+    "download_text": "793.4k"
+  },
+  {
+    "id": "baidu/Unlimited-SVG",
     "pipeline_tag": "Image Text To Text",
-    "updated_text": "Updated 2 days ago",
-    "download_text": "2.4M"
+    "updated_text": "Updated today",
+    "download_text": "206"
   },
   {
-    "id": "inworld/voice-isolator",
-    "pipeline_tag": "Audio To Audio",
-    "updated_text": "Updated 12 days ago",
-    "download_text": "15.2k"
-  },
-  {
-    "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-    "pipeline_tag": "Image Text To Text",
-    "updated_text": "Updated 2 days ago",
-    "download_text": "762.5k"
+    "id": "Amazon-FMR/Ergo",
+    "pipeline_tag": "Text Generation",
+    "updated_text": "Updated today",
+    "download_text": "41"
   },
   {
     "id": "SulphurAI/Sulphur-3",
     "pipeline_tag": "",
-    "updated_text": "Updated 5 days ago",
-    "download_text": "189.7k"
+    "updated_text": "Updated 10 days ago",
+    "download_text": "1.0M"
   }
 ]
