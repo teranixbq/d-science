@@ -1,32 +1,32 @@
 [
   {
-    "id": "thinkingmachines/Inkling-2-Mini",
+    "id": "Qwen/Qwen4-35B-A3B",
     "pipeline_tag": "Image Text To Text",
-    "updated_text": "Updated 1 days ago",
-    "download_text": "264.8k"
-  },
-  {
-    "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-    "pipeline_tag": "Text Generation",
-    "updated_text": "Updated 7 days ago",
-    "download_text": "793.4k"
-  },
-  {
-    "id": "baidu/Unlimited-SVG",
-    "pipeline_tag": "Image Text To Text",
-    "updated_text": "Updated today",
-    "download_text": "206"
+    "updated_text": "Updated 2 days ago",
+    "download_text": "102.8k"
   },
   {
     "id": "Amazon-FMR/Ergo",
     "pipeline_tag": "Text Generation",
-    "updated_text": "Updated today",
-    "download_text": "41"
+    "updated_text": "Updated 2 days ago",
+    "download_text": "22.5k"
   },
   {
-    "id": "SulphurAI/Sulphur-3",
-    "pipeline_tag": "",
-    "updated_text": "Updated 10 days ago",
-    "download_text": "1.0M"
+    "id": "unsloth/Qwen4-35B-A3B-GGUF",
+    "pipeline_tag": "Image Text To Text",
+    "updated_text": "Updated 2 days ago",
+    "download_text": "11.2M"
+  },
+  {
+    "id": "baidu/Unlimited-SVG",
+    "pipeline_tag": "Image Text To Text",
+    "updated_text": "Updated 5 days ago",
+    "download_text": "25.4k"
+  },
+  {
+    "id": "thinkingmachines/Inkling-2-Mini",
+    "pipeline_tag": "Image Text To Text",
+    "updated_text": "Updated 5 days ago",
+    "download_text": "350.2k"
   }
 ]
